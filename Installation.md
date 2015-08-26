@@ -2,7 +2,7 @@
 To get you up and running you'll need a BeagleBone Black embedded development board, an MPU9250 9DOF sensor and the software to connect it all.
 
 Assuming you followed the [beaglebone.org Getting Started guide](http://beagleboard.org/getting-started) 
-and have a working BeagleBone Black, you can SSH into it and we can move on to installing the software.
+and have a working BeagleBone Black, you can SSH into it as root and we can move on to installing the software.
 
 ## Installation
 
@@ -12,7 +12,7 @@ package.
 First things first, its a good idea to have all the tools needed
 to install the package on your BeagleBone system.
 
-While SSH-ed into your BBB on Debian or Ubuntu run:
+While SSH-ed into your BBB on Debian or Ubuntu run (as root):
 
     apt-get update && apt-get install python-serial python-setuptools python-dev python-smbus python-pip
 

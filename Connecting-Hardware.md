@@ -21,3 +21,6 @@ connector on the BeagleBone Black.
 When connected, your cables should look something like this:
 
 ![GIMP takes a long time](images/BBB_SPI0_to_MPU9250.png "Wiring an MPU9250 to a BeagleBone Black")
+
+
+Moving on to some [actual tests](Sensor-Testing)
