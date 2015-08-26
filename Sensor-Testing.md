@@ -71,6 +71,8 @@ examples to get an idea what the BeagleSat API can do and how it does it.
 For a more detailed rundown of the API functionality and available methods,
 take a look at the [API Documentation](API-Main).
 
+<a name="visualize" /> 
+
 ## Visualizing your generated data
 
 Optionally, after you have generated a test dataset, you can run the visualize.py script to get a graphic representation of the processed data.
