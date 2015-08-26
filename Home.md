@@ -14,7 +14,8 @@
 It's an open-source nano satellite platform based on the BeagleBone
 embedded development board.
 
-A framework and tool set for designing your very own CubeSat from the
+A framework and tool set for designing your very own
+[CubeSat](https://en.wikipedia.org/wiki/CubeSat) from the
 ground up, while expanding the CubeSat community and bringing space that 
 much closer to anyone willing to hack. 
 
@@ -32,7 +33,7 @@ much closer to anyone willing to hack.
 <a name="how"/>
 ## How to get started?
 
-It's super easy to get started and you should check the wiki page at [Getting Started](/nvisnjic/BeagleSat/wiki/Getting-Started).
+It's super easy to get started and you should check the wiki page at [Getting Started](/Getting-Started).
 
 BeagleBone is our platform of choice, so assuming you have a [BeagleBone Black](http://beagleboard.org/black) nearby, you should definitely head to [BeagleBoard.org for some basic setup tips](http://beagleboard.org/getting-started)
 
