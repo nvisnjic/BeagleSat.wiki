@@ -28,7 +28,7 @@ package
     
 
 Finishing the install without, errors your all set to start 
-[connecting your hardware](Connecting-Hardware.md).
+[connecting your hardware](Connecting-Hardware).
 
 BeagleSat uses the PyBBIO library for interfacing with input-output 
 devices and it will install it as a dependency if it's missing from your
@@ -46,6 +46,6 @@ If you want to remove your beaglesat install, similarly run:
 
     pip uninstall beaglesat
 
-But you'll probably want to [test it first](/testing).
+But you'll probably want to [test it first](#testing).
 
 
