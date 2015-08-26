@@ -33,7 +33,9 @@ much closer to anyone willing to hack.
 <a name="how"/>
 ## How to get started?
 
-It's super easy to get started and you should check the wiki page at [Getting Started](/Getting-Started).
+It's super easy to get started and you should check the wiki pages under
+Getting Started in the sidebar, or proceed directly to
+[installation](Installation.md).
 
 BeagleBone is our platform of choice, so assuming you have a [BeagleBone Black](http://beagleboard.org/black) nearby, you should definitely head to [BeagleBoard.org for some basic setup tips](http://beagleboard.org/getting-started)
 
