@@ -97,7 +97,7 @@ You can use the script using only raw data as well. It will compute the fitting 
 Using the reference data, you should see a 3D plot similar to:
 
 
-![MatPlotLib has pretty graphs!](images/visualize.png "Raw \(magenta\) and corrected \(blue\) data")
+![MatPlotLib has pretty graphs!](images/visualize.png "Raw \(magenta\) and corrected \(blue\) data, translucent blue sphere is for reference only")
 
 
 Congratulations, you've went through the crash course on how to use 
